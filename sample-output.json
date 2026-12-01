@@ -1,0 +1,191 @@
+[
+  {
+    "domain": "stripe.com",
+    "input": "stripe.com",
+    "websiteUrl": "https://stripe.com/",
+    "httpStatus": 200,
+    "reachable": true,
+    "companyName": "Stripe",
+    "tagline": "Stripe powers online and in-person payment processing and financial solutions for businesses of all sizes.",
+    "logoUrl": "https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg",
+    "language": "en",
+    "industry": null,
+    "foundedYear": null,
+    "location": null,
+    "socialLinks": {
+      "linkedin": "https://www.linkedin.com/company/stripe",
+      "twitter": "https://twitter.com/stripe",
+      "github": "https://github.com/stripe",
+      "youtube": "https://youtube.com/@stripe",
+      "facebook": "https://www.facebook.com/StripeHQ",
+      "instagram": "https://www.instagram.com/stripehq",
+      "crunchbase": "https://www.crunchbase.com/organization/stripe"
+    },
+    "emails": [
+      "contact@example.com"
+    ],
+    "phones": [],
+    "techStack": [
+      "Atlassian",
+      "Contentful",
+      "Next.js",
+      "Stripe"
+    ],
+    "techCategories": {
+      "framework": [
+        "Next.js"
+      ],
+      "cms": [
+        "Contentful"
+      ],
+      "payments": [
+        "Stripe"
+      ]
+    },
+    "emailProvider": "Google Workspace",
+    "dnsProvider": "AWS Route 53",
+    "securitySignals": {
+      "hasHttps": true,
+      "hasSpf": true,
+      "hasDmarc": true,
+      "verifiedTools": [
+        "Apple",
+        "Atlassian",
+        "DocuSign",
+        "Google Search Console",
+        "Linear",
+        "Meta Business",
+        "Microsoft 365",
+        "OpenAI",
+        "Stripe"
+      ]
+    },
+    "atsPlatform": null,
+    "careersUrl": "https://stripe.com/careers",
+    "isHiring": true,
+    "contactPagesChecked": [],
+    "enrichedAt": "2026-12-01T15:15:42Z"
+  },
+  {
+    "domain": "shopify.com",
+    "input": "shopify.com",
+    "websiteUrl": "https://shopify.com/",
+    "httpStatus": 403,
+    "reachable": false,
+    "companyName": "Shopify",
+    "tagline": null,
+    "logoUrl": null,
+    "language": null,
+    "industry": null,
+    "foundedYear": null,
+    "location": null,
+    "socialLinks": {},
+    "emails": [],
+    "phones": [],
+    "techStack": [
+      "Atlassian",
+      "Cloudflare",
+      "Stripe",
+      "Zendesk"
+    ],
+    "techCategories": {
+      "cdn": [
+        "Cloudflare"
+      ]
+    },
+    "emailProvider": "Google Workspace",
+    "dnsProvider": "gold.foundationdns.org",
+    "securitySignals": {
+      "hasHttps": false,
+      "hasSpf": true,
+      "hasDmarc": true,
+      "verifiedTools": [
+        "Amazon SES",
+        "Apple",
+        "Atlassian",
+        "DocuSign",
+        "Google Search Console",
+        "Linear",
+        "Meta Business",
+        "Microsoft 365",
+        "OpenAI",
+        "Stripe",
+        "Zendesk"
+      ]
+    },
+    "atsPlatform": null,
+    "careersUrl": null,
+    "isHiring": false,
+    "contactPagesChecked": [],
+    "enrichedAt": "2026-12-01T15:15:42Z"
+  },
+  {
+    "domain": "cloudflare.com",
+    "input": "cloudflare.com",
+    "websiteUrl": "https://www.cloudflare.com/",
+    "httpStatus": 200,
+    "reachable": true,
+    "companyName": "Cloudflare",
+    "tagline": "Welcome to Cloudflare - Powering the next generation of applications",
+    "logoUrl": "https://www.cloudflare.com/logo.svg",
+    "language": "en",
+    "industry": null,
+    "foundedYear": null,
+    "location": null,
+    "socialLinks": {
+      "linkedin": "https://www.linkedin.com/company/cloudflare",
+      "twitter": "https://x.com/cloudflare",
+      "github": "https://github.com/cloudflare"
+    },
+    "emails": [],
+    "phones": [],
+    "techStack": [
+      "Astro",
+      "Atlassian",
+      "Cloudflare",
+      "Google Tag Manager",
+      "OneTrust",
+      "Salesforce",
+      "Stripe",
+      "Zendesk"
+    ],
+    "techCategories": {
+      "framework": [
+        "Astro"
+      ],
+      "analytics": [
+        "Google Tag Manager"
+      ],
+      "cdn": [
+        "Cloudflare"
+      ],
+      "privacy": [
+        "OneTrust"
+      ]
+    },
+    "emailProvider": "Custom / Self-hosted",
+    "dnsProvider": "ns4.cloudflare.com",
+    "securitySignals": {
+      "hasHttps": true,
+      "hasSpf": true,
+      "hasDmarc": true,
+      "verifiedTools": [
+        "Apple",
+        "Atlassian",
+        "Google Search Console",
+        "Meta Business",
+        "Microsoft 365",
+        "Miro",
+        "Salesforce",
+        "Stripe",
+        "Zendesk",
+        "Zoom"
+      ]
+    },
+    "atsPlatform": null,
+    "careersUrl": null,
+    "isHiring": false,
+    "contactPagesChecked": [],
+    "enrichedAt": "2026-12-01T15:15:43Z"
+  }
+]
